@@ -12,4 +12,5 @@ Face Alignment
 Face Recognition
 -----------------------
 
-
+- [DeepID](../DeepID)
+- [ResNet](../ResNet)
